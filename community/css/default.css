@@ -1,0 +1,349 @@
+/* Default CSS-template for Refragged v.4.0. */
+
+body {	
+	margin: 0px;
+	padding: 0px;
+	background-color: #666666;
+	color: #FFFFFF;
+	font-family: verdana, helvetica, arial, sans-serif;
+	font-size: 10px;
+	text-align: center;
+	vertical-align: top;
+	color: #000000;
+}
+
+table {
+	font-size: 10px;
+}
+
+a { color: #FF6600; background-color: transparent; text-decoration: none; font-weight: bold; }
+a:hover { background-color: #000000; }
+
+hr {
+	color: #999999;
+	height: 1px;
+}
+
+hr.thickblack {
+	color: #000000;
+	height: 2px;
+}
+
+
+table.background {
+	padding: 0px;
+	margin: auto;
+	text-align: center;
+	border-style: none;
+	border-width: 1px;
+	border-color: #ffffff;
+	vertical-align: top;
+}
+
+
+td.middle {
+	margin: 0px;
+	padding: 0px;
+	border-style: none;
+	border-width: 1px;
+	border-color: #ffffff;
+	background-color: transparent;
+	vertical-align: top;
+	text-align: left;
+}
+
+td.layout-bg {
+	margin: 0px;
+	padding: 0px;
+	border-style: none;
+	background-color: transparent;
+	vertical-align: top;
+	text-align: left;
+}
+
+/* MENYER */
+table.meny {
+	margin: 0px 0px 4px 0px;
+	padding: 0px;
+	border-style: solid;
+	border-width: 1px 1px 2px 1px;
+	border-color: #000000;
+	text-align: left;
+}
+
+table.meny th {
+	margin: 0px;
+	padding: 1px 4px 2px 1px;
+	border-style: none;
+	border-width: 0px;
+	background-color: #000000;
+	color: #FFFFFF;
+	font-family: verdana, helvetica, arial, sans-serif;
+	font-size: 11px;
+	font-weight: bold;
+	text-align: left;
+}
+
+table.meny td {
+	margin: 0px;
+	padding: 2px 4px 2px 4px;
+	border-style: solid none solid none;
+	border-width: 1px 0px 1px 0px;
+	border-color: #323232 #353535 #7E7E7E #353535;
+	background-color: #525252;
+	color: #FFFFFF;
+	font-family: verdana, helvetica, arial, sans-serif;
+	font-size: 10px;
+	text-align: left;
+}
+
+
+
+
+
+
+table.nyheter-datum {
+	margin: 20px 5px 10px 5px;
+	vertical-align: top;
+}
+
+table.nyheter-datum td {
+	padding: 0px;
+	border-style: solid none solid none;
+	border-width: 1px 0px 1px 0px;
+	border-color: #FF6600;
+	background-color: transparent;
+	color: #FFFFFF;
+	font-family: verdana, helvetica, arial, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	height: 30px;
+	text-align: left;
+}
+
+table.body {
+	margin: 0px 5px 6px 5px;
+	padding: 0px;
+	border-style: solid;
+	border-width: 1px;
+	border-color: #000000;
+	vertical-align: top;
+}
+td.text-body {
+	padding: 4px;
+	background-color: #e3e3e3;
+	color: #000000;
+	border-style: none none solid none;
+	border-width: 1px;
+	border-color: #000000;
+	font-family: verdana, helvetica, arial, sans-serif;
+	font-size: 10px;
+	line-height: 13px;
+	text-align: left;
+}
+th.text-top {
+	padding: 1px 4px 2px 4px;
+	border-style: none;
+	border-width: 0px;
+	background-color: #000000;
+	color: #FFFFFF;
+	font-family: verdana, helvetica, arial, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-align: left;
+}
+td.text-datum {
+	padding: 1px 4px 1px 4px;
+	border-style: none none solid none;
+	border-width: 1px;
+	border-color: #000000;
+	background-color: #AFAFAF;
+	color: #000000;
+	font-family: verdana, helvetica, arial, sans-serif;
+	font-size: 9px;
+	text-align: left;
+}
+
+td.text-datum a {
+	color: #000000;
+	font-weight: normal;
+}
+
+td.text-datum a:hover {
+	color: #ff6600;
+}
+
+
+table.logo {
+	margin: 4px 0px 4px 0px;
+	padding: 0px;
+	border-style: solid;
+	border-width: 1px 1px 2px 1px;
+	border-color: #000000;
+	valign: top;
+}
+td.logo {
+	margin: 0px;
+	padding: 0px;
+	border-style: solid none solid none;
+	border-width: 1px;
+	border-color: #000000;
+	valign: center;
+	background-image: none;
+	width: 768px;
+	height: 130px;
+}
+td.logo-over {
+	padding: 0x;
+	border-style: solid none none none;
+	border-width: 1px;
+	border-color: #7E7E7E #FFFFFF #000000 #FFFFFF;
+	background-color: #525252;
+	color: #ffffff;
+	height: 10px;
+}
+td.logo-beneath {
+	padding: 0px;
+	background-color: #525252;
+	border-style: none none solid none;
+	border-width: 1px;
+	border-color: #000000 #FFFFFF #7E7E7E #FFFFFF;
+	color: #ffffff;
+	height: 10px;
+}
+
+
+table.sidfot {
+	margin: 10px 0px 10px 0px;
+}
+table.sidfot td {
+	padding: 5px 4px 5px 4px;
+	border-style: solid none solid none;
+	border-width: 1px 0px 1px 0px;
+	border-color: #FF6600;
+	background-color: transparent;
+	color: #FFFFFF;
+	font-family: verdana, helvetica, arial, sans-serif;
+	letter-spacing: 2px;
+	font-size: 10px;
+	font-weight: bold;
+	height: 30px;
+	text-align: center;
+}
+
+
+table.meny img {
+	margin: 10px;
+	border-style: solid;
+	border-width: 1px;
+	border-color: #000000;
+}
+
+table.meny th img {
+	margin: 3px;
+	border-style: solid;
+	border-width: 1px;
+	border-color: #000000;
+}
+
+
+
+/* LISTOR */
+table.list {
+	margin: 0px 5px 6px 5px;
+	padding: 0px;
+	border-style: solid;
+	border-width: 1px 1px 2px 1px;
+	border-color: #000000;
+	text-align: left;
+}
+
+
+td.list {
+	margin: 0px;
+	padding: 2px 4px 2px 4px;
+	border-style: solid none solid none;
+	border-width: 1px 0px 1px 0px;
+	border-color: #323232 #353535 #7E7E7E #353535;
+	background-color: #525252;
+	color: #FFFFFF;
+	font-family: verdana, helvetica, arial, sans-serif;
+	font-size: 10px;
+	text-align: left;
+}
+
+
+p {
+	margin: 8px 0px 0px 0px;
+}
+
+
+
+
+/* Forms e.t.c. */
+input, textarea {
+	border-style: solid;
+	border-width: 1px;
+	border-color: #666666;
+	background-color: #ffffff;
+	font-family: verdana, sans-serif;
+	font-size: 8pt;
+}
+
+input.button {
+	border-style: solid;
+	border-width: 1px;
+	border-color: #000000;
+	background-color: #666666;
+	font-weight: bold;
+	color: #ffffff;
+}
+
+#poll {
+	margin: 0px;
+	border-style: none;
+	width: 100%;
+}
+#poll td {
+	width: 100%;
+	padding: 0px;
+	margin: 0px;
+	border-style: none;
+}
+
+#poll td img {
+	padding: 0px;
+	margin: 2px 0px 10px 0px;
+	border-style: solid;
+	border-width: 1px;
+	border-color: #000000;
+}
+
+#poll input {
+	background-color: transparent;
+	border-style: none;
+}
+
+form {
+	margin: 0px;
+	border-style: none;
+}
+
+blockquote {
+	margin: 10px;
+	line-height: 12px;
+}
+
+
+ul {
+	font-weight: bold;
+}
+
+li {
+	font-weight: normal;
+}
+
+h1 {
+	font-size: 14pt;
+	margin: 10px 0px 0px 0px;
+}
